@@ -41,3 +41,14 @@ The system distinguishes reserved parking spots from ones available to ad hoc gu
 
 ### UC3 - Calculate Parking Fee
 When a vehicle is ready to exit, the system calculates the fee owed based on how long the vehicle was in the garage. Overage rates are applied if the allowed duration has been exceeded.
+
+### UC4 - Verify Payment Prior to Vehicle Exit
+The system records payment transactions and confirms that a vehicle has paid before its exit is permitted. The payments are recorded to a log for later system audits.
+
+### UC5 - Real-Time Reporting of Garage Status
+The operator can view the current state of all parking spots in the garage and generate a daily activity summary.
+
+## Non-Functional Requirements
+Daniel's core problem is that the garage gets overfilled because the available parking spot count is not reliable. If the system loses track of occupancy even once, it can potentially invalidate the other system functions. The system must first and foremost provide accurate data. 
+
+

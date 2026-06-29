@@ -4,24 +4,28 @@
 
 ## Assigned Scenario - A Day in the Life of Daniel
 
-* Morning *
+** Morning **
 Daniel opens the downtown parking garage he manages. A car enters, but he’s not sure if the garage is already full. “We’ve had issues before with letting too many cars in,” he says. Without a clear count of available spots, it’s easy to overfill the garage.
 
-* Late Morning *
+** Late Morning **
 A monthly subscriber calls saying their reserved spot was taken. Daniel frowns. “That shouldn’t happen,” he says, realizing there’s no clear way to distinguish reserved spaces from general ones when the garage gets busy.
 
-* Lunch *
+** Lunch **
 While reviewing payments, Daniel notices some cars have stayed longer than expected without paying extra. “We should be charging based on time,” he thinks, realizing there’s no consistent way to calculate fees when someone exceeds their allowed duration.
 
-* Afternoon *
+** Afternoon **
 A car tries to exit, but the driver claims they already paid. Daniel checks manually but can’t find a clear record. “There should be a way to confirm payment before letting cars out,” he says, worried about mistakes going unnoticed.
 
-* Evening *
+** Evening **
 Before closing, Daniel reviews the day. Some spots were empty while others were double-used. “If I could see which spots are occupied, reserved, or available in real time, this would be much easier,” he thinks. Right now, everything depends on guesswork.
 
+---
+ 
 ## Business Requirement
 
 Develop a parking garage management software that enables garage operators to accurately track spot availability, enforce reserved spot assignments, calculate parking fees based on duration of use, verify payment has been received before a vehicle exits, and view the real-time status of all parking spots; eliminating the guesswork and potential for errors the current manual process introduces.
+
+---
 
 ## Use Cases
 ### UC1 - Enter / Exit Vehicle

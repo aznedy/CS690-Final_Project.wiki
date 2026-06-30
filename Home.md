@@ -28,12 +28,12 @@ Before closing, Daniel reviews the day. Some spots were empty while others were 
  
 ## Business Requirement
 
-Develop a parking garage management software that enables garage operators to accurately track garage utilization and ensure payments are collected; eliminating the guesswork and potential for errors the current manual process introduces.
+Develop a parking garage management software that enables garage operators to accurately track garage utilization and ensure payments are collected; eliminating the guesswork and potential for errors that the current manual process introduces.
 
 ---
 
 ## Use Cases
-### UC1 - Enter / Exit Vehicle
+### UC1 - Record Entry / Exit of a vehicle
 A vehicle arrives at the garage. The system checks whether a spot is available before permitting entry, records the vehicle's entry time, and later processes the exit.
 
 #### UC1 Functional Requirements
@@ -48,7 +48,6 @@ The system distinguishes reserved parking spots from ones available to ad hoc gu
 + [FR-04: Mark parking spots as either reserved or general](https://github.com/aznedy/CS690-Final_Project/issues/4)
 + [FR-05: Prevent a non-subscriber from occupying reserved parking spots](https://github.com/aznedy/CS690-Final_Project/issues/5)
 + [FR-06: Display the subscriber associated with a reserved parking spot](https://github.com/aznedy/CS690-Final_Project/issues/6)
-
 
 
 ### UC3 - Calculate Parking Fee

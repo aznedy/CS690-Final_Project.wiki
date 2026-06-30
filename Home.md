@@ -55,8 +55,8 @@ The system distinguishes reserved parking spots from ones available to ad hoc gu
 When a vehicle is ready to exit, the system calculates the fee owed based on how long the vehicle was in the garage. Overage rates are applied if the allowed duration has been exceeded.
 
 #### UC3 Functional Requirements
-+ [FR-07: Calculate the parking fee from entry and exit timestamps](https://github.com/aznedy/CS690-Final_Project/issues/7
-+ [FR-08: Apply an overtime rate calculation when the allowed duration is exceeded](https://github.com/aznedy/CS690-Final_Project/issues/8
++ [FR-07: Calculate the parking fee from entry and exit timestamps](https://github.com/aznedy/CS690-Final_Project/issues/7)
++ [FR-08: Apply an overtime rate calculation when the allowed duration is exceeded](https://github.com/aznedy/CS690-Final_Project/issues/8)
 + [FR-09: Display an itemized fee breakdown](https://github.com/aznedy/CS690-Final_Project/issues/9)
 
 ### UC4 - Verify Payment Prior to Vehicle Exit

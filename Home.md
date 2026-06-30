@@ -78,6 +78,6 @@ The operator can view the current state of all parking spots in the garage and g
 ## Non-Functional Requirements
 Daniel's core problem is that the garage gets overfilled because the available parking spot count is not reliable. If the system loses track of occupancy even once, it can potentially invalidate the other system functions. The system must first and foremost provide accurate data. 
 
-+ [NFR-01: Reliability - parking spot count and status must remain accurate throughout entry & exit operations](https://github.com/aznedy/CS690-Final_Project/issues/15)
++ [NFR-01: Data Reliability - parking spot count and status must remain accurate throughout entry & exit operations](https://github.com/aznedy/CS690-Final_Project/issues/15)
 
 

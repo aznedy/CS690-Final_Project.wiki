@@ -28,7 +28,7 @@ Before closing, Daniel reviews the day. Some spots were empty while others were 
  
 ## Business Requirement
 
-Develop a parking garage management software that enables garage operators to accurately track spot availability, enforce reserved spot assignments, calculate parking fees based on duration of use, verify payment has been received before a vehicle exits, and view the real-time status of all parking spots; eliminating the guesswork and potential for errors the current manual process introduces.
+Develop a parking garage management software that enables garage operators to accurately track garage utilization and ensure payments are collected; eliminating the guesswork and potential for errors the current manual process introduces.
 
 ---
 

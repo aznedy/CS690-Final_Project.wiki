@@ -36,19 +36,48 @@ Develop a parking garage management software that enables garage operators to ac
 ### UC1 - Enter / Exit Vehicle
 A vehicle arrives at the garage. The system checks whether a spot is available before permitting entry, records the vehicle's entry time, and later processes the exit.
 
+#### UC1 Functional Requirements
+*FR-01: Check parking spot availability on vehicle entry - https://github.com/aznedy/CS690-Final_Project/issues/1
+*FR-02: Block vehicle entry when the garage is at full capacity - https://github.com/aznedy/CS690-Final_Project/issues/2
+*FR-03: Record vehicle entry timestamp - https://github.com/aznedy/CS690-Final_Project/issues/3
+
 ### UC2 - Manage Reserved Spots
 The system distinguishes reserved parking spots from ones available to ad hoc guests and ensures that only authorized subscribers may use reserved spaces.
+
+#### UC2 Functional Requirements
+FR-04: Mark parking spots as either reserved or general - https://github.com/aznedy/CS690-Final_Project/issues/4
+FR-05: Prevent a non-subscriber from occupying reserved parking spots - https://github.com/aznedy/CS690-Final_Project/issues/5
+FR-06: Display the subscriber associated with a reserved parking spot - https://github.com/aznedy/CS690-Final_Project/issues/6
+
+
 
 ### UC3 - Calculate Parking Fee
 When a vehicle is ready to exit, the system calculates the fee owed based on how long the vehicle was in the garage. Overage rates are applied if the allowed duration has been exceeded.
 
+#### UC3 Functional Requirements
+FR-07: Calculate the parking fee from entry and exit timestamps - https://github.com/aznedy/CS690-Final_Project/issues/7
+FR-08: Apply an overtime rate calculation when the allowed duration is exceeded - https://github.com/aznedy/CS690-Final_Project/issues/8
+FR-09: Display an itemized fee breakdown - https://github.com/aznedy/CS690-Final_Project/issues/9
+
 ### UC4 - Verify Payment Prior to Vehicle Exit
 The system records payment transactions and confirms that a vehicle has paid before its exit is permitted. The payments are recorded to a log for later system audits.
+
+#### UC4 Functional Requirements
+FR-10: Record payment with the amount and timestamp - https://github.com/aznedy/CS690-Final_Project/issues/10
+FR-11: Require confirmed payment before allowing the vehicle to exit - https://github.com/aznedy/CS690-Final_Project/issues/11
+FR-12: Maintain a payment log - https://github.com/aznedy/CS690-Final_Project/issues/12
 
 ### UC5 - Real-Time Reporting of Garage Status
 The operator can view the current state of all parking spots in the garage and generate a daily activity summary.
 
+#### UC5 Functional Requirements
+FR-13: Display each parking spot's status - https://github.com/aznedy/CS690-Final_Project/issues/13
+FR-14: Generate a daily activity summary - https://github.com/aznedy/CS690-Final_Project/issues/14
+
+
 ## Non-Functional Requirements
 Daniel's core problem is that the garage gets overfilled because the available parking spot count is not reliable. If the system loses track of occupancy even once, it can potentially invalidate the other system functions. The system must first and foremost provide accurate data. 
+
+NFR-01: Reliability - parking spot count and status must remain accurate throughout entry & exit operations - https://github.com/aznedy/CS690-Final_Project/issues/15
 
 

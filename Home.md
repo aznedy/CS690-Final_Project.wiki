@@ -103,4 +103,6 @@ Daniel's primary problem is that the garage gets overfilled because the availabl
 | UC5 - View Garage Status | Low | As commented on a couple requirements, there is no secondary sensor to tell which spaces are occupied or by whom. This reporting is largely dependent on reliable inputs from the operator, as well as customers following the rules. Recommend that v2.0 will include an integration of parking sensors as well as operator training to ensure 100% capture of spot availability. | 
 
 #### Functional Requirement Priorities
-Functional requirement priorities are indicated with the Github label. Any deviation from the associated use case are included in the issue notes. 
+Functional requirement priorities are indicated with the Github label on the issues page. Any deviation from the associated use case priority are included in the issue notes. 
+
+The Non-functional Requirements are listed in priority order. 

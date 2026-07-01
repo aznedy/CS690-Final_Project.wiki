@@ -80,3 +80,20 @@ Daniel's primary problem is that the garage gets overfilled because the availabl
 + [NFR-01: Data Reliability - parking spot count and status must remain accurate throughout entry & exit operations](https://github.com/aznedy/CS690-Final_Project/issues/15)
 
 
+## Contraints
+- The application must be console-based. 
+- The application must use the latest version of dotnet (version 10)
+
+## Prototype
+
+[See Prototype Page](http://to-do-hyperlink.neet)
+
+## Prioritization
+
+| Use Case | Priority | Reasoning |
+| --- | --- | --- |
+| UC1 - Track the Entry & Exit of Vehicles | High | This is the core application requirement, all other Use Cases depend on this | 
+| UC3 - Calculate Parking Fee | High | This is the main driver of revenue for the garage, unpaid service is an immediate (likely) unrecoverable loss |
+| UC2 - Manage Reserved Spots | Medium | Subscribers can still park without them, but miss out on premium spaces, may require refunds if the service is unavailable | 
+| UC4 - Verify Payment Before Exit | Medium | This is tertiary to UC2, for the initial release, there is no plan for an integration to a payment processor. The entries recorded for exit / fees can substitute for this, since these will remain a manual process for this version. |
+| UC5 - View Garage Status | Low | As commented on a couple requirements, there is no secondary sensor to tell which spaces are occupied or by whom. This reporting is largely dependent on reliable inputs from the operator, as well as customers following the rules. Recommend that v2.0 will include an integration of parking sensors as well as operator training to ensure 100% capture of spot availability. | 

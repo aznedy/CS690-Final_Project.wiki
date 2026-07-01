@@ -78,7 +78,7 @@ The operator can view the current state of all parking spots in the garage and g
 
 + [NFR-02: Physically mark the reserved spots, so that they are not occupied by ad hoc guests.](https://github.com/aznedy/CS690-Final_Project/issues/16)
 
-UC2 Requires the management of subscriptions, but cannot physically stop ad hoc guests from parking in the reserved spots.
+UC2 Requires the management of subscriptions, but cannot physically stop ad hoc guests from parking in the reserved spots. Signage is a deterrent against misuse, a software record is not. 
 
 + [NFR-01: Data Reliability - parking spot count and status must remain accurate throughout entry & exit operations](https://github.com/aznedy/CS690-Final_Project/issues/15)
 

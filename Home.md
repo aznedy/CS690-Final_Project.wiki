@@ -45,7 +45,7 @@ A vehicle arrives at the garage. The system checks whether a spot is available b
 The system shall allow the management of subscriptions and association to a reserved space. 
 
 #### UC2 Functional Requirements
-+ [FR-04: Add / Remove / Modify Subscriber Data](https://github.com/aznedy/CS690-Final_Project/issues/4)
++ [FR-04: Add / Remove / Modify Subscriber Data](https://github.com/aznedy/CS690-Final_Project/issues/4)  
 
 ~~+ [FR-05: Prevent a non-subscriber from occupying reserved parking spots](https://github.com/aznedy/CS690-Final_Project/issues/5)~~ - Not a viable software function. Will be handled by NFR-02.
 + [FR-06: Display a report of subscribers including the assigned spot, associated vehicle tag and subscription expiration](https://github.com/aznedy/CS690-Final_Project/issues/6)

@@ -42,13 +42,12 @@ A vehicle arrives at the garage. The system checks whether a spot is available b
 + [FR-03: Record vehicle entry timestamp](https://github.com/aznedy/CS690-Final_Project/issues/3)
 
 ### UC2 - Manage Subscriptions / Assign Reserved Spots
-
-The system shall allow the management of subscriptions and present a report of subscribers along with their assigned spot and associated tag. 
+The system shall allow the management of subscriptions and association to a reserved space. 
 
 #### UC2 Functional Requirements
-+ [FR-04: List Subscribers (Spot, Plate, Subscription Expiration)](https://github.com/aznedy/CS690-Final_Project/issues/4)
-+ [FR-05: Prevent a non-subscriber from occupying reserved parking spots](https://github.com/aznedy/CS690-Final_Project/issues/5)
-+ [FR-06: Display the subscriber associated with a reserved parking spot](https://github.com/aznedy/CS690-Final_Project/issues/6)
++ [FR-04: Add / Remove / Modify Subscriber Data](https://github.com/aznedy/CS690-Final_Project/issues/4)
+~~ + [FR-05: Prevent a non-subscriber from occupying reserved parking spots](https://github.com/aznedy/CS690-Final_Project/issues/5) ~~ - Not a viable software function. Will be handled by NFR-02.
++ [FR-06: Display a report of subscribers including the assigned spot, associated vehicle tag and subscription expiration](https://github.com/aznedy/CS690-Final_Project/issues/6)
 
 
 ### UC3 - Calculate Parking Fee
@@ -77,16 +76,15 @@ The operator can view the current state of all parking spots in the garage and g
 
 ## Non-Functional Requirements
 
-+ NFR-01: Physically mark the reserved spots, so that they are not occupied by ad hoc guests. 
++ NFR-02: Physically mark the reserved spots, so that they are not occupied by ad hoc guests. 
 
-UC2 Requires the management of subscriptions
+UC2 Requires the management of subscriptions, but cannot physically stop ad hoc guests from parking in the reserved spots.
+
++ [NFR-01: Data Reliability - parking spot count and status must remain accurate throughout entry & exit operations](https://github.com/aznedy/CS690-Final_Project/issues/15)
 
 Daniel's primary problem is that the garage gets overfilled because the available parking spot count is not reliable. If the system loses track of occupancy even once, it can potentially invalidate the other system functions. The system must first and foremost provide accurate data. 
 
-+ [NFR-02: Data Reliability - parking spot count and status must remain accurate throughout entry & exit operations](https://github.com/aznedy/CS690-Final_Project/issues/15)
-
-
-## Contraints
+## Constraints
 - The application must be console-based. 
 - The application must use the latest version of dotnet (version 10)
 

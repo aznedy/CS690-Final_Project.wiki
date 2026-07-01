@@ -46,8 +46,8 @@ The system shall allow the management of subscriptions and association to a rese
 
 #### UC2 Functional Requirements
 + [FR-04: Add / Remove / Modify Subscriber Data](https://github.com/aznedy/CS690-Final_Project/issues/4)  
++ [FR-06: Display a report of subscribers including the assigned spot, associated vehicle tag and subscription expiration](https://github.com/aznedy/CS690-Final_Project/issues/6)  
 + [FR-05: Allow occupancy of a reserved spot, if no subscriber assigned](https://github.com/aznedy/CS690-Final_Project/issues/5)
-+ [FR-06: Display a report of subscribers including the assigned spot, associated vehicle tag and subscription expiration](https://github.com/aznedy/CS690-Final_Project/issues/6)
 
 
 ### UC3 - Calculate Parking Fee

@@ -76,7 +76,7 @@ The operator can view the current state of all parking spots in the garage and g
 
 ## Non-Functional Requirements
 
-+ NFR-02: Physically mark the reserved spots, so that they are not occupied by ad hoc guests. 
++ [NFR-02: Physically mark the reserved spots, so that they are not occupied by ad hoc guests.](https://github.com/aznedy/CS690-Final_Project/issues/16)
 
 UC2 Requires the management of subscriptions, but cannot physically stop ad hoc guests from parking in the reserved spots.
 

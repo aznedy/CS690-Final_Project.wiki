@@ -41,11 +41,12 @@ A vehicle arrives at the garage. The system checks whether a spot is available b
 + [FR-02: Block vehicle entry when the garage is at full capacity](https://github.com/aznedy/CS690-Final_Project/issues/2)
 + [FR-03: Record vehicle entry timestamp](https://github.com/aznedy/CS690-Final_Project/issues/3)
 
-### UC2 - Manage Reserved Spots
-The system distinguishes reserved parking spots from ones available to ad hoc guests and ensures that only authorized subscribers may use reserved spaces.
+### UC2 - Manage Subscriptions / Assign Reserved Spots
+
+The system shall allow the management of subscriptions and present a report of subscribers along with their assigned spot and associated tag. 
 
 #### UC2 Functional Requirements
-+ [FR-04: Mark parking spots as either reserved or general](https://github.com/aznedy/CS690-Final_Project/issues/4)
++ [FR-04: List Subscribers (Spot, Plate, Subscription Expiration)](https://github.com/aznedy/CS690-Final_Project/issues/4)
 + [FR-05: Prevent a non-subscriber from occupying reserved parking spots](https://github.com/aznedy/CS690-Final_Project/issues/5)
 + [FR-06: Display the subscriber associated with a reserved parking spot](https://github.com/aznedy/CS690-Final_Project/issues/6)
 
@@ -75,9 +76,14 @@ The operator can view the current state of all parking spots in the garage and g
 
 
 ## Non-Functional Requirements
+
++ NFR-01: Physically mark the reserved spots, so that they are not occupied by ad hoc guests. 
+
+UC2 Requires the management of subscriptions
+
 Daniel's primary problem is that the garage gets overfilled because the available parking spot count is not reliable. If the system loses track of occupancy even once, it can potentially invalidate the other system functions. The system must first and foremost provide accurate data. 
 
-+ [NFR-01: Data Reliability - parking spot count and status must remain accurate throughout entry & exit operations](https://github.com/aznedy/CS690-Final_Project/issues/15)
++ [NFR-02: Data Reliability - parking spot count and status must remain accurate throughout entry & exit operations](https://github.com/aznedy/CS690-Final_Project/issues/15)
 
 
 ## Contraints

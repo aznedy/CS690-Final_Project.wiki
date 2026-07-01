@@ -66,7 +66,7 @@ The system records payment transactions and confirms that a vehicle has paid bef
 + [FR-11: Require confirmed payment before allowing the vehicle to exit](https://github.com/aznedy/CS690-Final_Project/issues/11)
 + [FR-12: Maintain a payment log](https://github.com/aznedy/CS690-Final_Project/issues/12)
 
-### UC5 - Real-Time Reporting of Garage Status
+### UC5 - On-Demand Reporting of Garage Status
 The operator can view the current state of all parking spots in the garage and generate a daily activity summary.
 
 #### UC5 Functional Requirements

@@ -90,7 +90,7 @@ Daniel's primary problem is that the garage gets overfilled because the availabl
 
 ## Prototype
 
-[See Prototype Page](http://to-do-hyperlink.neet)
+[Prototype Page](https://github.com/aznedy/CS690-Final_Project/wiki/Prototype)
 
 ## Prioritization
 

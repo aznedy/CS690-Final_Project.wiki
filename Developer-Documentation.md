@@ -23,15 +23,15 @@
 
 ## Clone the repository to your local environment
 * Run the following command to clone
-  * ```git clone https://github.com/aznedy/CS690-Final_Project
+  * ```git clone https://github.com/aznedy/CS690-Final_Project```
 
 ## Testing
 * change directory to the project folder, then run the test command
-  ```cd ParkingGarage```
+  ```cd ParkingGarage```  
   ```dotnet test```
 
 ## Running the application
 * change directory to the project folder, run the application  
-  ```cd ParkingGarageManagement\ParkingGarage```
+  ```cd ParkingGarageManagement\ParkingGarage```  
   ```dotnet run```
 

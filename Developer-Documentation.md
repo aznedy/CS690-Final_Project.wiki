@@ -4,18 +4,18 @@
 
 * Linux:
   * apt-get based distributions:  
-    sudo apt-get install -y dotnet-sdk-10.0
+    ```sudo apt-get install -y dotnet-sdk-10.0```
 
   * dnf-based distributions:  
-    sudo dnf install dotnet-sdk-10.0
+    ```sudo dnf install dotnet-sdk-10.0```
 
 ## GIT
 
 * Install Git from the official page [Windows](https://git-scm.com/install/windows)
 
 * Linux
-  * apt-get based distributions:
-    sudo apt-get install -y git
+  * apt-get based distributions:  
+    ```sudo apt-get install -y git```
 
-  * dnf-based distributions:
-    sudo dnf install -y git
+  * dnf-based distributions:  
+    ```sudo dnf install -y git```

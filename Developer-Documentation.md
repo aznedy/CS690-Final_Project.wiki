@@ -35,3 +35,16 @@
   ```cd ParkingGarageManagement\ParkingGarage```  
   ```dotnet run```
 
+## Development
+The repository is protected, so please reach out via github if you wish to collaborate. Feel free to fork the code if it is interesting to you. 
+
+## Making a release
+* Using the VSCode CLI, ensure your working directory is the solution folder
+  * run the command  
+    ```dotnet publish```
+
+  * change directory to ParkingGarageManagement\ParkingGarage\bin\Release\net10.0 
+    ```zip -r ParkingGarageManagement.zip *``` to create the archive.
+
+* Create a new release in Github with the proper versioning and check-in notes  
+K THX, bye

@@ -26,7 +26,7 @@
   * ```git clone https://github.com/aznedy/CS690-Final_Project```
 
 ## Testing
-* change directory to the project folder, then run the test command
+* change directory to the project folder, then run the test command  
   ```cd ParkingGarage```  
   ```dotnet test```
 
@@ -43,7 +43,7 @@ The repository is protected, so please reach out via github if you wish to colla
   * run the command  
     ```dotnet publish```
 
-  * change directory to ParkingGarageManagement\ParkingGarage\bin\Release\net10.0 
+  * change directory to ParkingGarageManagement\ParkingGarage\bin\Release\net10.0  
     ```zip -r ParkingGarageManagement.zip *``` to create the archive.
 
 * Create a new release in Github with the proper versioning and check-in notes  

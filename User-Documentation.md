@@ -19,6 +19,10 @@
 
 <img width="407" height="214" alt="UI_V1 0_RecordEntry" src="https://github.com/user-attachments/assets/7ea818c7-8bb6-436d-9d07-e1b02f6e5ef2" />
 
+### Garage Full  
+* If the garage is full, the program will print the red garage full message to the screen.
+<img width="206" height="68" alt="image" src="https://github.com/user-attachments/assets/8b5a87e0-8d6b-46b3-ab87-769bb2f6c881" />  
+
 ## Record Exit
 * The record exit screen presents a list of the currently parked vehicle tags. Select the entry in the list to record the exit. Subsequently the application returns to the main menu. 
 

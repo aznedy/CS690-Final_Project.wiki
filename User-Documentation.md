@@ -30,6 +30,11 @@
 
 <img width="356" height="225" alt="UI_V1 0_RecordExit" src="https://github.com/user-attachments/assets/2911f743-f30b-443f-9292-c3ff806ca427" />
 
+### Exit Record & Fee  
+* Upon selecting the exit in the exit menu, the system will record the exit and print the fee on screen.
+<img width="364" height="180" alt="UI_Exit_wFee" src="https://github.com/user-attachments/assets/b8b85b06-0de8-4ee1-88a6-766c3fb41731" />
+
+
 ## Check Available 
 * The check available entry prints the current / total available spaces count and immediately returns to the main menu. This display will have additional functionality in later releases. 
 <img width="297" height="235" alt="UI_V1 0_CheckAvailable" src="https://github.com/user-attachments/assets/81e14735-3608-47c2-b452-e83f644b2791" />

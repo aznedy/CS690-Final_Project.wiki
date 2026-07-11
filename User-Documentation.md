@@ -31,7 +31,7 @@
 <img width="356" height="225" alt="UI_V1 0_RecordExit" src="https://github.com/user-attachments/assets/2911f743-f30b-443f-9292-c3ff806ca427" />
 
 ### Exit Record & Fee  
-* Upon selecting the exit in the exit menu, the system will record the exit and print the fee on screen.
+* Upon selecting the vehicle tag in the exit menu, the system will record the exit and print the fee on screen.
 <img width="364" height="180" alt="UI_Exit_wFee" src="https://github.com/user-attachments/assets/b8b85b06-0de8-4ee1-88a6-766c3fb41731" />
 
 

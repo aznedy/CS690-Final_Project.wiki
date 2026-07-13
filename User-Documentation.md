@@ -7,7 +7,8 @@
 
 ## Usage
 * The application presents the main menu when started
-<img width="432" height="145" alt="UI_V1 0_MainMenu" src="https://github.com/user-attachments/assets/91abf628-61f3-4d1a-ac33-29f887f217fd" />
+<img width="461" height="158" alt="v2_UI_MainMenu" src="https://github.com/user-attachments/assets/b076b96a-3adb-410e-bfd1-4144342bb1e6" />
+
 
 * Use the up and down arrow keys to select the menu option you want to use
   * The option is selected when the '>' appears to the left of the option. 
@@ -17,12 +18,14 @@
   * Press the Enter key after the alphanumeric tag details have been entered. 
   * The application displays a status message after the vehicle entry has been recorded, then returns to the main menu.
 
-<img width="407" height="214" alt="UI_V1 0_RecordEntry" src="https://github.com/user-attachments/assets/7ea818c7-8bb6-436d-9d07-e1b02f6e5ef2" />
+<img width="293" height="109" alt="v2_UI_RecordEntry" src="https://github.com/user-attachments/assets/cab39ccb-60ac-4759-90d4-d31a35371365" />
+
 
 ### Garage Full  
 * If the garage is full, the program will print the red garage full message to the screen.
  
-<img width="412" height="135" alt="UI_Garage_Full" src="https://github.com/user-attachments/assets/7cb34da2-db56-4761-8ec7-fbe8f7ee4082" />
+<img width="462" height="154" alt="v2_UI_RecordEntryFull" src="https://github.com/user-attachments/assets/c7b24962-5024-4455-9114-c013072d700d" />
+
 
 
 ## Record Exit

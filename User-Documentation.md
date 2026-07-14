@@ -30,17 +30,40 @@
 
 ## Record Exit
 * The record exit screen presents a list of the currently parked vehicle tags. Select the entry in the list to record the exit. Subsequently the application returns to the main menu. 
+<img width="586" height="385" alt="v2_UI_RecordExit" src="https://github.com/user-attachments/assets/e9223e8f-527e-4385-8bed-ebc415440b6a" />
 
-<img width="356" height="225" alt="UI_V1 0_RecordExit" src="https://github.com/user-attachments/assets/2911f743-f30b-443f-9292-c3ff806ca427" />
+
 
 ### Exit Record & Fee  
-* Upon selecting the vehicle tag in the exit menu, the system will record the exit and print the fee on screen.
-<img width="364" height="180" alt="UI_Exit_wFee" src="https://github.com/user-attachments/assets/b8b85b06-0de8-4ee1-88a6-766c3fb41731" />
+* Upon selecting the vehicle tag in the exit menu, the system will record the exit and print the fee, along with an itemized fee list on screen.
+<img width="532" height="322" alt="v2_UI_RecordExitFeeBreakDown" src="https://github.com/user-attachments/assets/51536967-7d2b-4bdb-893a-0824ecae7f66" />
+
+## Manage Subscribers Functions  
+Upon launching the manage subscribers menu, the subscribers table is presented, along with the functions menu. 
+
+### Add Subscribers
+<img width="646" height="360" alt="v2_UI_ManageSubscribersMain" src="https://github.com/user-attachments/assets/81add4da-ed7d-413d-8401-07c626f1fd0e" />
+
+* Selecting the add subscribers menu presents a submenu, where each field can be entered serially.
+
+<img width="646" height="268" alt="v2_UI_ManageSubscribersAdd" src="https://github.com/user-attachments/assets/871bc75c-0c84-4702-8492-c64591547ad9" />
+
+### Modify Subscriber
+<img width="651" height="375" alt="v2_UI_ManageSubscribersMod" src="https://github.com/user-attachments/assets/a72153ed-0e5a-47a3-9841-407e1efefdb5" />
+
+* The modify subscriber menu presents the subscriber fields and allows editing of each field.
+
+<img width="642" height="226" alt="v2_UI_ManageSubscribersModEdit" src="https://github.com/user-attachments/assets/4474fab8-0d01-48f3-942c-bfd6d907db4b" />
+
+### Remove Subscriber
+* The remove subscriber presents a list of subscribers, and allows deletion. There is a confirmation step after selecting the subscriber, in case one is selected in error.
+<img width="648" height="379" alt="v2_UI_ManageSubscribersRemove" src="https://github.com/user-attachments/assets/d9b77292-3d3e-4299-903f-8274bddf5609" />
 
 
-## Check Available 
-* The check available entry prints the current / total available spaces count and immediately returns to the main menu. This display will have additional functionality in later releases. 
-<img width="297" height="235" alt="UI_V1 0_CheckAvailable" src="https://github.com/user-attachments/assets/81e14735-3608-47c2-b452-e83f644b2791" />
+## Spot Status
+* The spot status presents the status of each spot. There are several statues: [A]vailable, [O]ccupied, [R]eserved, Subscribed, [U] Reserved, Unassigned. _(v3.0 Enhancement) will allow assigement of a spot with [U] status_
+
+<img width="640" height="268" alt="v2_UI_SpotStatus" src="https://github.com/user-attachments/assets/6ea872ce-bb36-4107-80ce-cc73b91a49b4" />
 
 
 

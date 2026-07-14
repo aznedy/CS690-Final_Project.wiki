@@ -56,12 +56,12 @@ Upon launching the manage subscribers menu, the subscribers table is presented, 
 <img width="642" height="226" alt="v2_UI_ManageSubscribersModEdit" src="https://github.com/user-attachments/assets/4474fab8-0d01-48f3-942c-bfd6d907db4b" />
 
 ### Remove Subscriber
-* The remove subscriber presents a list of subscribers, and allows deletion. There is a confirmation step after selecting the subscriber, in case one is selected in error.
+* The remove subscriber presents a list of subscribers, and allows deletion. There is a confirmation step after selecting the subscriber, in case one is selected in error.  
 <img width="648" height="379" alt="v2_UI_ManageSubscribersRemove" src="https://github.com/user-attachments/assets/d9b77292-3d3e-4299-903f-8274bddf5609" />
 
 
 ## Spot Status
-* The spot status presents the status of each spot. There are several statues: [A]vailable, [O]ccupied, [R]eserved, Subscribed, [U] Reserved, Unassigned. _(v3.0 Enhancement) will allow assigement of a spot with [U] status_
+* The spot status presents the status of each spot. There are several statues: [A]vailable, [O]ccupied, [R]eserved, Subscribed, [U] Reserved, Unassigned.   _(v3.0 Enhancement) will allow assigement of a spot with [U] status_
 
 <img width="640" height="268" alt="v2_UI_SpotStatus" src="https://github.com/user-attachments/assets/6ea872ce-bb36-4107-80ce-cc73b91a49b4" />
 

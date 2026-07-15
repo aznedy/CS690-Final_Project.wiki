@@ -38,6 +38,15 @@
 * Upon selecting the vehicle tag in the exit menu, the system will record the exit and print the fee, along with an itemized fee list on screen.
 <img width="532" height="322" alt="v2_UI_RecordExitFeeBreakDown" src="https://github.com/user-attachments/assets/51536967-7d2b-4bdb-893a-0824ecae7f66" />
 
+### Payments  
+* When exiting the operator will be prompted to record one or more payment. The payment screen will prompt for additional payments if the full balance is not satisfied on the previous.  
+  * The initial selection is the payment type Cash or Card
+  <img width="1132" height="731" alt="v3_UI_Payment" src="https://github.com/user-attachments/assets/85338489-be23-4fd8-8f2c-cef16f12519d" />
+
+  * Then the payment amount - the screenshot shows a cash and a card payment. 
+  <img width="1381" height="988" alt="v3_UI_RecordExitFeeBreakDown Payments" src="https://github.com/user-attachments/assets/751d9ed4-bf42-4dee-8df7-b977d7a66719" />
+
+
 ## Manage Subscribers Functions  
 Upon launching the manage subscribers menu, the subscribers table is presented, along with the functions menu. 
 

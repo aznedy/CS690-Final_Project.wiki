@@ -69,6 +69,12 @@ Upon launching the manage subscribers menu, the subscribers table is presented, 
 <img width="648" height="379" alt="v2_UI_ManageSubscribersRemove" src="https://github.com/user-attachments/assets/d9b77292-3d3e-4299-903f-8274bddf5609" />
 
 
+## Daily Report
+* The Daily Report presents a list of the last 7 dates and allows selection to display a report containing Total Entries, Total Exits, Revenue Collected and the Entries per hour bar graph. 
+<img width="800" height="520" alt="v3_UI_DailyReport" src="https://github.com/user-attachments/assets/e223ea08-27a5-46bb-8c4a-3c99a99727b0" />
+
+
+
 ## Spot Status
 * The spot status presents the status of each spot. There are several statues:  
 [A]vailable, [O]ccupied, [R]eserved, Subscribed, [U] Reserved, Unassigned.   

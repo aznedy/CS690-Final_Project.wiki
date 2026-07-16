@@ -78,7 +78,6 @@ Upon launching the manage subscribers menu, the subscribers table is presented, 
 ## Spot Status
 * The spot status presents the status of each spot. There are several statues:  
 [A]vailable, [O]ccupied, [R]eserved, Subscribed, [U] Reserved, Unassigned.   
-_(v3.0 Enhancement) will allow assigement of a spot with [U] status_
 
 <img width="640" height="268" alt="v2_UI_SpotStatus" src="https://github.com/user-attachments/assets/6ea872ce-bb36-4107-80ce-cc73b91a49b4" />
 
